@@ -9,6 +9,16 @@ Linux Mint
 VMWare Workstation
 VirtualBox
 
+# Table of Contents
+
+- [Windows Server 2025 Setup](#1-windows-server-2025)
+- [Setup before installing Active Directoy](#setup-before-installing-active-directory)
+- [Setting up Active Directory](#setting-up-active-directory)
+- [Creating Userss and Computers](#creating-users-and-computers)
+- [Connecting to the Domain Controller](#connecting-to-the-domain-controller)
+- [Setting up a DCHP server](#setting-up-a-dhcp-server)
+
+
 ## 1. Windows Server 2025
 My current VMWare VM setup:
 
@@ -122,6 +132,7 @@ Finished the process of not have a complex password just for this homelab, but I
 ![Virtual system layout](photos/Pasted%20image%2020261006154200.png)
 
 </details>
+
 
 ## Connecting to the Domain Controller
 Im on my Linux Mint machine running VirtualBox with a modified version of Windows 11 to work on a system with tpm 1.1. I tired to connect the virtual machine to my domain controller but ending up failing. Looks like a dns issue. 
