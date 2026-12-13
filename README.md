@@ -91,5 +91,3 @@ After the setup, I didn't get an results that the installation was successful. I
 ## Creating Users and Computers
 ### Quick Overview
 I created the user "John Smith" and also the computer "hl-1". I didn't want to have complex passwords for this home lab, so I ended up disabling it in the group policy for the entire domain.
-
-Test
