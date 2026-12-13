@@ -91,3 +91,50 @@ After the setup, I didn't get an results that the installation was successful. I
 ## Creating Users and Computers
 ### Quick Overview
 I created the user "John Smith" and also the computer "hl-1". I didn't want to have complex passwords for this home lab, so I ended up disabling it in the group policy for the entire domain.
+
+<details>
+<summary>Click to expand too see my process💻</summary>
+
+![Virtual system layout](photos/Pasted%20image%2020260917163421.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006151538.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006151636.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006151731.png)
+
+For this demo, I decided that I didn't want to use the default password length.
+
+![Virtual system layout](photos/Pasted%20image%2020261006151821.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006152041.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006152145.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006153103.png)
+
+Finished the process of not have a complex password just for this homelab, but I know in the real world it is nessesary. Restarted the server, but I forgot that I could run the *gpupdate /force* in the command prompt. 
+
+![Virtual system layout](photos/Pasted%20image%2020261006154055.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006154148.png)
+
+![Virtual system layout](photos/Pasted%20image%2020261006154200.png)
+
+</details>
+
+## Connecting to the Domain Controller
+Im on my Linux Mint machine running VirtualBox with a modified version of Windows 11 to work on a system with tpm 1.1. I tired to connect the virtual machine to my domain controller but ending up failing. Looks like a dns issue. 
+
+<details>
+<summary>Click to expand too see my process💻</summary>
+
+![Virtual system layout](photos/Screenshot%20from%202026-10-07%2013-39-55%201.png)
+![Virtual system layout](photos/2026-10-07_15-38.png)
+![Virtual system layout](photos/2026-10-07_15-39.png)
+
+![Virtual system layout](photos/2026-10-07_15-40.png)
+
+</details>
+
+## Setting up a DHCP server
