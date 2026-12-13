@@ -18,8 +18,8 @@ VirtualBox
 - [Connecting to the Domain Controller](#connecting-to-the-domain-controller)
 - [Setting up a DCHP server](#setting-up-a-dhcp-server)
 
-
 ## 1. Windows Server 2025
+<details>
 My current VMWare VM setup:
 
 
@@ -30,9 +30,9 @@ The second adapter, which the other virtual machines would connect to the Window
 Here is a diagram of how my setup should work:
 
 ![Virtual system layout](photos/VM%20layout.drawio.png)
+</details>
 
 ## Setup before installing Active Directory
-
 ### Quick overview:
 My first step was to setup my first network adapter to use a static IP address from my router, so I am able to install and setup Active Directory. I went through the process of finding out what my current IP address/MAC address is through the command prompt using *ipconfig /all* so I am able to reserve my current address on my routers DHCP server. In the network adapter properties I changed the *TCP/IPv4* settings to use my static IP that I just reserved. I pinged google.com to make sure that I was able to commutate with the outside world.
 
