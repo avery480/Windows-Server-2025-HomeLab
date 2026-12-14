@@ -3,11 +3,14 @@ The goal for this home lab is to create a simulated business network through vir
 
 What I have used to build this Home Lab.
 
-Windows Server 2025
-Windows 11 (modified to work on a Dell T1700 and iMac 2013)
-Linux Mint
-VMWare Workstation
-VirtualBox
+- Windows Server 2025
+- Windows 11 (modified to work on a Dell T1700 and iMac 2013)
+- Linux Mint
+- VMWare Workstation
+- VirtualBox
+
+
+I know this looks like a tutorial, but I'm writing it as a story you can follow along to.
 
 # Table of Contents
 
@@ -17,9 +20,12 @@ VirtualBox
 - [Creating Userss and Computers](#creating-users-and-computers)
 - [Connecting to the Domain Controller](#connecting-to-the-domain-controller)
 - [Setting up a DCHP server](#setting-up-a-dhcp-server)
+- [Configuring virtual network adapters](#configuring-virtual-network-adapters)
 
 ## 1. Windows Server 2025
 <details>
+<summary>Expand to see more.</summary>
+
 My current VMWare VM setup:
 
 
@@ -61,6 +67,7 @@ Made sure my static IP status was on.
 I entered in my static ip and the DNS to the first network adapter.
 
 ![Virtual system layout](photos/Pasted%20image%2020260916203846.png)
+
 Used the command prompt to *ping google.com* to make sure that I had access to the internet.
 
 </details>
@@ -148,4 +155,7 @@ Im on my Linux Mint machine running VirtualBox with a modified version of Window
 
 </details>
 
-## Setting up a DHCP server
+## Configuring virtual network adapters
+
+
+<img src="photos/network_adapter_vmware.png" width="500">
