@@ -3,11 +3,12 @@ The goal for this home lab is to create a simulated business network through vir
 
 What I have used to build this Home Lab.
 
-- Windows Server 2025
+- Windows Server 2025.
 - Windows 11 (modified to work on a Dell T1700 and iMac 2013)
-- Linux Mint
-- VMWare Workstation
-- VirtualBox
+    - Used Chris Titus WinUtl to remove all the AI, unwanted apps, and telemetry.  
+- Linux Mint.
+- VMWare Workstation.
+- VirtualBox.
 
 
 I know this looks like a tutorial, but I'm writing it as a story you can follow along to.
@@ -22,7 +23,7 @@ I know this looks like a tutorial, but I'm writing it as a story you can follow 
 - [Setting up a DCHP server](#setting-up-a-dhcp-server)
 - [Configuring virtual network adapters](#configuring-virtual-network-adapters)
 
-## 1. Windows Server 2025
+## 1. Windows Server 2025 <img src="https://windowsicons.alexmeub.com/icons/win98/png/computer_explorer-3.png" width="25">
 <details>
 <summary>Expand to see more.</summary>
 
@@ -153,9 +154,11 @@ Im on my Linux Mint machine running VirtualBox with a modified version of Window
 
 ![Virtual system layout](photos/2026-10-07_15-40.png)
 
+I should have installed the DHCP Server and configured it first before trying to connect my client virtual machine to the domain controller. 
+
 </details>
 
-## Configuring virtual network adapters
+## Configuring virtual network adapters <img src="https://windowsicons.alexmeub.com/icons/win98/png/inetcpl_4652.png" width="25">
 
 
 <img src="photos/network_adapter_vmware.png" width="500">
